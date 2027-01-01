@@ -1,12 +1,12 @@
 {
   "name": "Duck&Dungeon Optimize Test",
-  "version": "0.1.0-opt.1",
+  "version": "0.1.0-opt.2",
   "manifest_version": 1,
-  "background_url": "https://t0kens.github.io/duck-and-dungeon-opt/index.html?v=0.1.0-opt.1",
+  "background_url": "https://t0kens.github.io/duck-and-dungeon-opt/index.html?v=0.1.0-opt.2",
   "action": {
     "title": "Duck&Dungeon Opt",
     "icon": "https://t0kens.github.io/duck-and-dungeon-opt/icons/duck-and-dungeon.svg?v=2",
-    "popover": "https://t0kens.github.io/duck-and-dungeon-opt/initiative.html?v=0.1.0-opt.1",
+    "popover": "https://t0kens.github.io/duck-and-dungeon-opt/initiative.html?v=0.1.0-opt.2",
     "width": 340,
     "height": 150
   }
