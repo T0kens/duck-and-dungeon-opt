@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Duck&Dungeon Optimize Test</title>
+  <script type="module" crossorigin src="./assets/overlay-BIVEOjIS.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/constants-Bm-kBvjd.js">
+  <link rel="modulepreload" crossorigin href="./assets/initiative-model-C4O82ObA.js">
+  <link rel="modulepreload" crossorigin href="./assets/condition-defaults-Bt_SBfsp.js">
+  <link rel="modulepreload" crossorigin href="./assets/combat-stats-DxWxnLkC.js">
+  <link rel="stylesheet" crossorigin href="./assets/overlay-D67_rMm2.css">
+</head>
+<body>
+ <main id="turn-overlay" class="turn-overlay is-hidden" aria-live="polite">
+  <header class="turn-topbar">
+   <span id="turn-context" class="turn-context"></span>
+   <button id="collapse-turn" type="button" aria-expanded="true" title="Collapse turn card">⌃ TURN</button>
+   <button id="end-turn" type="button">END TURN →</button>
+  </header>
+  <section class="turn-body">
+   <img id="character-image" class="character-image is-hidden" alt="Focus character">
+   <div class="turn-copy">
+    <div class="identity-row">
+     <div id="character-name" class="character-name">Character</div>
+     <div id="combat-badges" class="combat-badges is-hidden"></div>
+    </div>
+    <div id="combat-hp" class="combat-hp is-hidden">
+     <div class="hp-track">
+      <div id="hp-fill" class="hp-fill"></div>
+      <div id="hp-value" class="hp-value"></div>
+     </div>
+    </div>
+    <div id="death-row" class="death-row is-hidden"></div>
+   </div>
+  </section>
+  <div id="turn-conditions" class="turn-conditions is-hidden"></div>
+ </main>
+</body>
+</html>

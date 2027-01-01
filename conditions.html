@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manage Conditions</title>
+  <script type="module" crossorigin src="./assets/conditions-CniLaud-.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/constants-Bm-kBvjd.js">
+  <link rel="modulepreload" crossorigin href="./assets/condition-defaults-Bt_SBfsp.js">
+  <link rel="modulepreload" crossorigin href="./assets/condition-badge-layout-C9dGmSgB.js">
+  <link rel="stylesheet" crossorigin href="./assets/conditions-Bd4M3da6.css">
+</head>
+<body>
+<main class="app">
+<header>
+ <div><p class="eyebrow">DUCK&amp;DUNGEON OPT</p><h1>Manage Conditions</h1><p id="character-name" class="subtitle">Loading character…</p></div>
+ <button id="close" class="close" aria-label="Close">×</button>
+</header>
+<section class="display-setting"><label for="show-on-token"><span><strong>Show Conditions on Token</strong><small>Display condition icons above this token.</small></span><input id="show-on-token" type="checkbox" checked></label></section>
+<section class="manager-section">
+ <div class="section-heading"><h2>Active Conditions</h2><div class="active-actions"><span id="active-count" class="count">0</span><button id="clear-conditions" class="clear-conditions" type="button" disabled>Clear Conditions</button></div></div>
+ <div id="active-list" class="active-list"><p class="empty">No active conditions.</p></div>
+</section>
+<section class="manager-section">
+ <div class="section-heading"><div><h2>Standard Conditions</h2><p class="section-subtitle">D&D 5e · Select a condition to toggle it.</p></div><div class="heading-actions"><span class="hint">15 CONDITIONS</span><button id="toggle-customize" class="customize-toggle" type="button" aria-pressed="false">⚙ Customize</button></div></div>
+ <label class="search-box"><span aria-hidden="true">⌕</span><input id="condition-search" type="search" placeholder="Search conditions…" autocomplete="off"><kbd>/</kbd></label>
+ <div id="standard-list" class="condition-grid"></div>
+</section>
+<section class="manager-section">
+ <div class="section-heading"><div><h2>Custom Conditions</h2><p class="section-subtitle">Your own conditions, shared with the room.</p></div><span id="custom-count" class="count">0</span></div>
+ <div id="custom-list" class="condition-grid"></div>
+ <form id="custom-form" class="custom-form">
+  <input id="custom-icon" class="custom-icon-input" maxlength="8" value="⭐" title="Emoji or short text" aria-label="New condition icon">
+  <input id="custom-name" maxlength="32" placeholder="New condition name…" required>
+  <label class="new-color-label" title="Choose condition color"><input id="custom-color" type="color" value="#8b7cf6" aria-label="New condition color"><span>Color</span></label>
+  <button type="submit">Add Condition</button>
+ </form>
+</section>
+<footer id="status" aria-live="polite">Changes sync to everyone in the room.</footer>
+</main>
+</body>
+</html>

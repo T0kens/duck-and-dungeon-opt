@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Duck&Dungeon Optimize Test Initiative</title>  <script type="module" crossorigin src="./assets/initiative-BxV7Oa4y.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/constants-Bm-kBvjd.js">
+  <link rel="modulepreload" crossorigin href="./assets/initiative-model-C4O82ObA.js">
+  <link rel="modulepreload" crossorigin href="./assets/turn-state-BcpPMT9G.js">
+  <link rel="modulepreload" crossorigin href="./assets/initiative-service-CHHjDaQT.js">
+  <link rel="stylesheet" crossorigin href="./assets/initiative-BXtd_SoQ.css">
+</head>
+<body><header><button id="round" title="Edit round"></button><strong>Initiative</strong><button id="previous" title="Previous turn" aria-label="Previous turn">←</button><button id="next" title="Next turn">Next →</button><button id="sort" title="Tracker options" aria-label="Tracker options" aria-expanded="false" aria-controls="sort-menu">⋯</button></header>
+<div id="round-controls" hidden><label for="round-input">Round</label><input id="round-input" type="number" min="0" step="1"><button id="round-save">Save</button><button id="round-cancel">Cancel</button></div>
+<nav id="sort-menu" hidden><span>Sort</span><button id="desc">High to low</button><button id="asc">Low to high</button><button id="round-reset" title="Reset round to 0">Reset round</button><button id="end-combat" class="danger-action" title="End combat">End Combat</button><div id="end-combat-options" class="end-combat-options" hidden><button id="end-combat-keep" title="Close Turn Card and keep initiative list">Close Card Only</button><button id="end-combat-clear" class="danger-action is-armed" title="Close Turn Card and clear all combatants">Clear List Too</button><button id="end-combat-cancel">Cancel</button></div><label class="card-setting"><input id="turn-card-enabled" type="checkbox"> Turn Card</label></nav>
+<main id="list"></main><footer><span id="status" role="status"></span></footer></body></html>
