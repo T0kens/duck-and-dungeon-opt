@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manage Combat Stats</title>
+</head>
+<body>
+  <main class="app">
+    <header class="window-header">
+      <div class="title-group">
+        <span class="title-icon" aria-hidden="true">⚔</span>
+        <div class="title-copy">
+          <h1>Stat Block</h1>
+          <span id="token-name">Loading token…</span>
+        </div>
+      </div>
+      <div class="header-meta"><span class="version">opt.1</span><span id="status" class="status" aria-live="polite">Loading…</span></div>
+    </header>
+
+    <section id="combat-stat-grid" class="stats" aria-label="Combat statistics">
+      <div class="stat hp">
+        <div class="card-heading"><span class="card-icon" aria-hidden="true">♥</span><label class="stat-label" for="hp-current">HP</label></div>
+        <div class="hp-values">
+          <label class="field-group" for="hp-current"><span>Current</span><input id="hp-current" type="number" inputmode="decimal" min="0" step="any" placeholder="Current" aria-label="Current HP"></label>
+          <span class="hp-divider" aria-hidden="true"></span>
+          <label class="field-group" for="hp-maximum"><span>Max</span><input id="hp-maximum" type="number" inputmode="decimal" min="0.01" step="any" placeholder="Max" aria-label="Maximum HP"></label>
+        </div>
+      </div>
+      <label class="stat thp" for="hp-temporary">
+        <span class="card-heading"><span class="card-icon" aria-hidden="true">⬟</span><span class="stat-label">THP</span></span>
+        <input id="hp-temporary" type="number" inputmode="decimal" min="0" step="any" placeholder="—">
+      </label>
+      <label class="stat ac" for="ac">
+        <span class="card-heading"><span class="card-icon" aria-hidden="true">◈</span><span class="stat-label">AC</span></span>
+        <input id="ac" type="number" inputmode="decimal" min="0" step="any" placeholder="—">
+      </label>
+    </section>
+
+    <section class="utility-row" aria-label="Height and damage or healing">
+      <label class="stat height" for="height">
+        <span class="card-heading"><span class="card-icon" aria-hidden="true">↕</span><span class="stat-label">Height</span></span>
+        <span class="unit-input"><input id="height" type="number" inputmode="decimal" step="any" placeholder="—" title="0 or blank removes badge; negative values allowed"><span>ft</span></span>
+      </label>
+      <div class="adjustment">
+        <label class="adjustment-title" for="hp-adjustment"><span class="card-icon" aria-hidden="true">⚔</span>Damage / Heal</label>
+        <div class="adjustment-controls"><input id="hp-adjustment" type="text" inputmode="decimal" placeholder="+/-" aria-label="Damage or healing amount"><button id="apply-adjustment" type="button" aria-label="Apply damage or healing" title="Apply">✓</button></div>
+      </div>
+    </section>
+
+    <section id="death-saves" class="death-saves" hidden aria-label="Death saves">
+      <div class="death-heading"><strong>☠ Death Save</strong><button id="roll-death-save" type="button" title="Roll a d20">🎲 Roll</button></div>
+      <div class="death-counts">
+        <label class="death-success">✓ Succeeds <input id="death-successes" type="number" inputmode="numeric" min="0" max="3" step="1" value="0"></label>
+        <label class="death-fail">✕ Fails <input id="death-failures" type="number" inputmode="numeric" min="0" max="3" step="1" value="0"></label>
+      </div>
+    </section>
+    <output id="death-result" class="death-result" aria-live="polite"></output>
+
+    <details class="settings">
+      <summary><span class="settings-icon" aria-hidden="true">⚙</span><span>Settings</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+      <div class="settings-options">
+        <label class="visibility"><input id="show-hp-bar" type="checkbox" checked aria-label="Show HP bar to players"><span>Show HP Bar</span></label>
+        <label class="visibility"><input id="show-hp-numbers" type="checkbox" checked aria-label="Show HP numbers to players"><span>Show HP Numbers</span></label>
+        <label class="visibility"><input id="allow-player-edit" type="checkbox" checked aria-label="Allow players to edit HP, THP, AC and height"><span>Allow Player Editing</span><span class="info" title="Allow players to edit combat stats">ⓘ</span></label>
+      </div>
+    </details>
+
+    <footer class="window-footer"><span class="save-icon" aria-hidden="true">✓</span><span>Changes are saved automatically</span></footer>
+  </main>
+  <script type="module" src="/src/combat-stats-manager.ts"></script>
+</body>
+</html>

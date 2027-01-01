@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Duck&Dungeon Optimize Test</title>
+</head>
+<body>
+ <main id="turn-overlay" class="turn-overlay is-hidden" aria-live="polite">
+  <header class="turn-topbar">
+   <span id="turn-context" class="turn-context"></span>
+   <button id="collapse-turn" type="button" aria-expanded="true" title="Collapse turn card">⌃ TURN</button>
+   <button id="end-turn" type="button">END TURN →</button>
+  </header>
+  <section class="turn-body">
+   <img id="character-image" class="character-image is-hidden" alt="Focus character">
+   <div class="turn-copy">
+    <div class="identity-row">
+     <div id="character-name" class="character-name">Character</div>
+     <div id="combat-badges" class="combat-badges is-hidden"></div>
+    </div>
+    <div id="combat-hp" class="combat-hp is-hidden">
+     <div class="hp-track">
+      <div id="hp-fill" class="hp-fill"></div>
+      <div id="hp-value" class="hp-value"></div>
+     </div>
+    </div>
+    <div id="death-row" class="death-row is-hidden"></div>
+   </div>
+  </section>
+  <div id="turn-conditions" class="turn-conditions is-hidden"></div>
+ </main>
+ <script type="module" src="/src/overlay.ts"></script>
+</body>
+</html>
