@@ -1,5 +1,5 @@
 import { CONDITION_DISPLAY_KEY, type PlayerCondition } from "./constants.ts";
-import { hpLabelUnit } from "./stat-badge-geometry.ts";
+import { tokenStatUnit } from "./stat-badge-geometry.ts";
 
 export interface ConditionMarkerSlot {
   id: string;
@@ -71,7 +71,7 @@ export function computeConditionBadgeLayout(
   count: number
 ): ConditionBadgeLayout[] {
   if (count <= 0) return [];
-  const unit = hpLabelUnit(sceneDpi, scale.x, scale.y);
+  const unit = tokenStatUnit(tokenWidth, tokenHeight);
   const preferredSize = unit * 0.21;
   const preferredGap = preferredSize * 0.14;
   const availableWidth = Math.max(1, tokenWidth);

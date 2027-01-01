@@ -10,6 +10,11 @@ export function hpLabelUnit(sceneDpi: number, scaleX: number, scaleY: number): n
   return sceneDpi * Math.sqrt(Math.abs(scaleX * scaleY));
 }
 
+/** Proportional sizing unit derived from actual rendered token dimensions (supports native 2x2/3x3 assets). */
+export function tokenStatUnit(tokenWidth: number, tokenHeight: number): number {
+  return Math.min(tokenWidth, tokenHeight);
+}
+
 export function hpLabelWidth(unit: number, tokenWidth: number): number {
   return Math.min(unit * 0.92, tokenWidth * 0.94);
 }

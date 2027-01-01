@@ -4,6 +4,7 @@ import {
   statBadgeWidth,
   hpNumberFontSize,
   hpLabelUnit,
+  tokenStatUnit,
   hpLabelWidth,
   imageTokenUnrotatedCenter,
   TOKEN_HP_NUMBER_SIZE_RATIO,
@@ -27,6 +28,9 @@ test("semantic badges give balanced width and widen for longer values", () => {
 test("token overlays stay compact, separated, and flush inside the bottom edge", () => {
   assert.equal(hpLabelUnit(100, 1, 1), 100);
   assert.equal(hpLabelUnit(100, 2, 2), 200);
+  assert.equal(tokenStatUnit(300, 300), 300); // Native 2x2 asset at scale 1
+  assert.equal(tokenStatUnit(150, 300), 150); // Tall 1x2 standee stays compact
+  assert.equal(hpLabelWidth(tokenStatUnit(300, 300), 300), 276);
   assert.equal(TOKEN_HP_LABEL_HEIGHT_RATIO, 0.17);
   assert.ok(TOKEN_HP_BOTTOM_INSET_RATIO > 0 && TOKEN_HP_BOTTOM_INSET_RATIO < 0.05);
   assert.ok(TOKEN_BADGE_TO_HP_GAP_RATIO >= 0.03);
